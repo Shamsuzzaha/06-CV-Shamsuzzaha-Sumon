@@ -1,0 +1,154 @@
+h1{
+    text-align: center;
+}
+#div1{
+    display: flex;
+    justify-content: space-around;
+     width: 350px;
+     margin: auto; 
+     text-align: center;
+     padding-bottom: 10px;
+}
+
+#cvpic{
+    width: 150px; 
+    height: auto; 
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+ul {
+    list-style-type: square;
+    line-height: 1.5;
+}
+
+html {
+
+    color-scheme: auto;
+    background-color: black;
+    overflow-y: scroll;
+    scroll-behavior: smooth;
+}
+
+header {
+    background-color: skyblue;
+    border-radius: 10px;
+}
+
+section {
+    padding: 10px 0;
+    border-radius: 10px;
+    background-color: rgba(237, 225, 225, 0.995);
+}
+
+table,tr,td,th{
+    border: 1px solid   blue ;
+}
+th{
+    background-color: black;
+    color: white;
+    padding: 0 20px;
+}
+
+table{
+background-color: rgb(192, 192, 192);
+/* text-align: center; */
+/* width: 300px; */
+/* margin-bottom: 30px; */
+}
+
+
+.centerdiv{
+  
+    margin: 0px auto;
+    display:flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+
+
+figcaption{
+    /* text-align: center; */
+    font-size: 0.9;
+    /* margin-bottom: 30px; */
+}
+
+#divfoot{
+    background-color: black;
+    color: white;
+    text-align: center;
+    border-radius: 5%;
+}
+
+
+h2{
+background-color: pink;
+border-radius: 3%;
+}
+
+p{
+text-indent: 10px;
+text-align: justify;
+padding: 10px;
+}
+
+.white {
+    text-decoration: none;
+    color: white;
+}
+
+/* .content {
+    display: flex;
+} */
+
+#bar{
+    position: sticky;
+    top: 0;
+    display:flex ;
+    justify-content: space-around;
+    background-color: gray;
+    color: white;
+    text-decoration: none;
+}
+
+.fulldiv{
+    margin: 10px;
+    display:flex ;
+    justify-content: space-evenly;
+}
+.cirdiv{
+    margin: 10px;
+   /* border: 1px solid black; */
+   
+}
+
+/* 
+@media (max-width: 768px) {
+    .fulldiv{
+       display: block;
+        justify-content: center;
+       
+    }
+    } */
+
+#map{
+    width: 350px;
+    height: auto;
+}
+
+.cerimg{
+    width: 300px;
+    height: auto;
+}
+
+button{
+    background-color: green;
+    color: white;
+    border: none;
+    padding: 10px;
+
+}
+button:hover{
+    background-color: red;
+    cursor: grab;
+}
